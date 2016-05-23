@@ -1,6 +1,6 @@
 # Matrix Multiplication Benchmarks
 
-This Project is comparing the runtime-performance when calculating the matrix multiplication with sparse matrices. Optimizing the Performance of the matrix multiplication is important, since the matrix multiplication is essential for many applications in the fields of statistics and data science. For example the [Cosine Similarity] (https://en.wikipedia.org/wiki/Cosine_similarity), which is used in many recommender Systems is based of a matrix multiplication. 
+This Project is measuring the runtime-performance when calculating the matrix multiplication with sparse matrices. Optimizing the Performance of the matrix multiplication is important, since the matrix multiplication is essential for many applications in the fields of statistics and data science. For example the [Cosine Similarity] (https://en.wikipedia.org/wiki/Cosine_similarity), which is used in many recommender Systems is based of a matrix multiplication. 
 
 #### 1. Benchmark: 
 #### Comparing the Runtime of SciPy's seven implementations for sparse matrices
