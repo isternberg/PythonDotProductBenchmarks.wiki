@@ -1,6 +1,6 @@
 # Matrix Multiplication Benchmarks
 
-This Project is measuring the runtime-performance when calculating the matrix multiplication with sparse matrices. Optimizing the Performance of the matrix multiplication is important, since the matrix multiplication is essential for many applications in the fields of statistics and data science. For example the [Cosine Similarity] (https://en.wikipedia.org/wiki/Cosine_similarity), which is used in many recommender Systems is based of a matrix multiplication. 
+This Project is measuring the runtime-performance when calculating the matrix multiplication with sparse matrices. Optimizing the Performance of the matrix multiplication is important, since the matrix multiplication is essential for many applications in the fields of statistics and data science. For example the [Cosine Similarity] (https://en.wikipedia.org/wiki/Cosine_similarity), which is used in many Recommender Systems is based on a matrix multiplication. 
 
 #### 1. Benchmark: 
 #### Comparing the Runtime of SciPy's seven implementations for sparse matrices
@@ -13,7 +13,7 @@ The [results](https://github.com/isternberg/PythonBenchmarks/blob/master/benchma
 
 #### 2. Benchmark
 #### Checking how sparse the matrices must be in order for Scipy's sparse matrices to be efficient
-Here the Runtime of Numpy is used as a reference to show how sparse (percent sparsity) the matrices must be in order to get a runtime improvement when using SciPy's sparse matrices
+Here the Runtime of Numpy is used as a reference to show how sparse (percent sparsity) the matrices must be in order to get a runtime improvement when using SciPy's sparse matrices.
 
 ![](https://github.com/isternberg/PythonBenchmarks/blob/master/benchmarks/results/02_scipy_vs_numpy/16-04-04-19-04/Matrixmultiplikation-Performance_%203000x3000%20Matrix.png)
 The Plot shows the runtime of the implementations CSC, CSR and BSR with different percent zeros (40% - 60%). The matrices which were used have the size 3000 x 3000. With this size a minimum of approx. 45% zeros is need in order to improve the performance using SciPy's sparse matrices. With larger matrices an even smaller percentage of zeros might be necessary.
